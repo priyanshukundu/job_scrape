@@ -1,0 +1,126 @@
+Senior Software Engineer - Identity & Access Management
+Lambda
+Location: Bellevue Office
+Link: https://jobs.ashbyhq.com/Lambda/479eed4c-ae60-4b61-ad25-fcd1323cb92f
+
+Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers. Lambda's mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligence. One person, one GPU.
+
+
+
+If you'd like to build the world's best AI cloud, join us.
+
+
+
+
+
+*Note: This position requires presence in our Bellevue or San Francisco office location 4 days per week; Lambda’s designated work from home day is currently Tuesday.
+
+
+
+Role Summary
+
+Build and scale Lambda’s Identity and Access Management (IAM) platform: the shared trust layer that lets a customer define identities, access, and key controls once, and have the Cloud API, managed Kubernetes, Storage, and future services enforce them consistently.
+
+As a Senior IAM Engineer, you will own the design and delivery of core IAM capabilities across authorization, identity and credential lifecycle, service and workload identity, and key control. You’ll help establish the contract that every Lambda service and region uses to identify callers and make least-privilege decisions, and you’ll ship enterprise features such as SCIM provisioning, custom roles, and cross-workspace resource sharing.
+
+This role sits where identity meets infrastructure security. IAM is on the path of every API call and cluster command, so a failure can expose resources or lock customers out. You’ll treat audit, revocation, availability, rollback, and on-call ownership as part of the product, not follow-up work. It suits engineers who enjoy security-critical systems, care about correctness and usability, and can drive complex work from design through production alongside Lambda’s Security, API Platform, and Service Platform teams. IAM underpins Lambda’s enterprise readiness and determines how customers securely access compute, data, and infrastructure at scale.
+
+
+
+What You’ll Do
+
+ - Design and build core IAM services: the principal model for users, services, and Lambda staff; roles and policies over Lambda resources; and the policy evaluator that makes least-privilege decisions
+
+ - Deliver enterprise identity features, including SCIM provisioning and offboarding, SAML/OIDC federation with customer identity providers, custom roles, and cross-workspace resource sharing
+
+ - Build the credential and delegation layer: API keys, scoped credentials, short-lived auth tokens, workload and service identity, and time-limited, auditable delegation for staff and services acting in customer accounts
+
+ - Help move IAM state and enforcement into independently deployed, regionally available services, with safe migrations, clear data-ownership boundaries, and rollback plans
+
+ - Work with Security on platform key custody and customer-managed encryption keys
+
+ - Partner with API Platform, Billing, Console Experience, Service Platform and Runtime, Core Cloud Platform, Storage, and managed Kubernetes teams so products reuse shared IAM instead of building their own roles or credentials
+
+ - Own IAM operational readiness: SLOs, monitoring, on-call, audit events, and debugging and resolving production incidents in services on the critical path of every API call
+
+ - Contribute to API design and design reviews, keeping identity and permission semantics consistent across services
+
+ - Mentor engineers and raise the bar on engineering quality and security practices
+
+You (Must-Haves)
+
+ - 5+ years of backend or platform engineering experience building production distributed systems
+
+ - Strong experience building authorization and identity systems, including RBAC and policy-based (ABAC or similar) models over a multi-tenant resource hierarchy
+
+ - Solid understanding of IAM fundamentals:
+
+ - Token-based authentication and delegation (OAuth2, OIDC, JWT)
+
+ - Enterprise federation and provisioning (SAML, OIDC, SCIM), including deprovisioning and access removal
+
+ - Credential lifecycle: issuance, scoping, rotation, expiry, and revocation
+
+ - Working knowledge of infrastructure security, including service-to-service authentication and least-privilege access in cloud environments
+
+ - Strong coding skills in Python or Go, with experience building and operating production backend services
+
+ - Experience designing APIs and working in service-oriented architectures in a cloud or SaaS environment
+
+ - Ability to independently own projects from design through rollout and monitoring in security-sensitive, high-availability systems
+
+ - Strong debugging, problem-solving, and communication skills, including writing design docs and working through security reviews
+
+Nice-to-Haves
+
+ - Experience with authorization policy engines and token-based access decisions across distributed services
+
+ - Experience with workload identity (mTLS), PKI and certificate lifecycle, and zero-standing-access models
+
+ - Familiarity with cloud KMS and HSM services, envelope encryption, and customer-managed key (CMEK or BYOK) models
+
+ - Experience with cloud-native IAM, such as AWS IAM and Kubernetes authentication and authorization (OIDC, webhooks, RBAC)
+
+ - Experience integrating SSO and MFA with enterprise identity providers (Auth0, Okta, Entra ID, WorkOS)
+
+ - Experience building IAM for a cloud provider or a developer or infrastructure platform, including multi-tenant isolation and delegated administration
+
+ - Experience with audit logging for access events and compliance frameworks such as SOC 2 or FedRAMP
+
+ - Familiarity with OAuth 2.0 for agents and third-party apps (authorization code flow with PKCE)
+
+ - Ability to work directly with customers and product to understand enterprise IAM requirements
+
+ - Strong academic background (EECS, Math, Software Engineering, Physics, or related fields)
+
+Salary Range Information
+
+The annual salary range for this position has been set based on market data and other factors. However, a salary higher or lower than this range may be appropriate for a candidate whose qualifications differ meaningfully from those listed in the job description.
+
+
+
+
+
+About Lambda
+
+ - Founded in 2012, with 500+ employees, and growing fast
+
+ - Our investors notably include TWG Global, US Innovative Technology Fund (USIT), Andra Capital, SGW, Andrej Karpathy, ARK Invest, Fincadia Advisors, G Squared, In-Q-Tel (IQT), KHK & Partners, NVIDIA, Pegatron, Supermicro, Wistron, Wiwynn, Gradient Ventures, Mercato Partners, SVB, 1517, and Crescent Cove
+
+ - We have research papers accepted at top machine learning and graphics conferences, including NeurIPS, ICCV, SIGGRAPH, and TOG
+
+ - Our values are publicly available: https://lambda.ai/careers
+
+ - We offer generous cash & equity compensation
+
+ - Health, dental, and vision coverage for you and your dependents
+
+ - Wellness and commuter stipends for select roles
+
+ - 401k Plan with 2% company match (USA employees)
+
+ - Flexible paid time off plan that we all actually use
+
+Equal Opportunity Employer
+
+Lambda is an Equal Opportunity employer. Applicants are considered without regard to race, color, religion, creed, national origin, age, sex, gender, marital status, sexual orientation and identity, genetic information, veteran status, citizenship, or any other factors prohibited by local, state, or federal law. Compensation: USD 266,000 - 395,000 per year.

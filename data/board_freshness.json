@@ -6,8 +6,8 @@
   "changed": "2026-11-30"
  },
  "Stripe": {
-  "n": 766,
-  "sig": "2c6cec9e07f6",
+  "n": 768,
+  "sig": "bcb5a3bfc2e3",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -18,8 +18,8 @@
   "changed": "2026-11-30"
  },
  "Coinbase": {
-  "n": 254,
-  "sig": "590067eab255",
+  "n": 253,
+  "sig": "2794248cf2af",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -48,8 +48,8 @@
   "changed": "2026-11-30"
  },
  "Capital One": {
-  "n": 2022,
-  "sig": "43b926bed0ef",
+  "n": 2021,
+  "sig": "1293c66cc504",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -60,44 +60,44 @@
   "changed": "2026-11-30"
  },
  "Citi": {
-  "n": 4080,
-  "sig": "0bf0a8e00b82",
+  "n": 4088,
+  "sig": "421d539c87e6",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Wells Fargo": {
-  "n": 1132,
-  "sig": "6addf30955bc",
+  "n": 1144,
+  "sig": "dd75a05ffcb6",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "RBC": {
-  "n": 744,
-  "sig": "ed2f6d23ac4e",
+  "n": 748,
+  "sig": "4169b7b9b645",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Barclays": {
-  "n": 555,
-  "sig": "cffbc5b9d32e",
+  "n": 554,
+  "sig": "ba5640da2bef",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "MUFG": {
-  "n": 681,
-  "sig": "acec72566c75",
+  "n": 682,
+  "sig": "aa3cb3379d2a",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "State Street": {
-  "n": 923,
-  "sig": "5eb13c368e70",
+  "n": 918,
+  "sig": "de6b090c418a",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "PNC": {
-  "n": 1596,
-  "sig": "e6d178c19088",
+  "n": 1605,
+  "sig": "c81690082bd6",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -150,14 +150,14 @@
   "changed": "2026-11-30"
  },
  "Truist": {
-  "n": 1260,
-  "sig": "800f603e1f3d",
+  "n": 1261,
+  "sig": "0a5c1f8fafee",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "US Bancorp": {
-  "n": 1005,
-  "sig": "35482487a020",
+  "n": 976,
+  "sig": "21aa2e5e636e",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -204,20 +204,20 @@
   "changed": "2026-11-30"
  },
  "SoFi": {
-  "n": 60,
-  "sig": "9d288cb63c79",
+  "n": 61,
+  "sig": "214230718779",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "JPMorgan Chase": {
-  "n": 6523,
-  "sig": "86c24931a105",
+  "n": 6522,
+  "sig": "b3031c248db3",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Bank of America": {
   "n": 1982,
-  "sig": "4fc9f3388913",
+  "sig": "e70e6d5536cf",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -234,8 +234,8 @@
   "changed": "2026-11-30"
  },
  "M&T Bank": {
-  "n": 738,
-  "sig": "a28738f43125",
+  "n": 740,
+  "sig": "0726d8e5e85e",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -270,8 +270,8 @@
   "changed": "2026-11-27"
  },
  "AECOM": {
-  "n": 5603,
-  "sig": "6e1438d5d972",
+  "n": 5605,
+  "sig": "332de2b84f26",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -342,8 +342,8 @@
   "changed": "2026-11-30"
  },
  "American Express": {
-  "n": 329,
-  "sig": "1004baf64499",
+  "n": 331,
+  "sig": "80a46447e25c",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -360,8 +360,8 @@
   "changed": "2026-11-30"
  },
  "BMO Financial Group": {
-  "n": 869,
-  "sig": "6ff50bfbc019",
+  "n": 875,
+  "sig": "07b893f697b4",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -373,7 +373,7 @@
  },
  "Flagstar Bank": {
   "n": 228,
-  "sig": "e42ac190f333",
+  "sig": "000cf7dad9ad",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -408,26 +408,26 @@
   "changed": "2026-11-23"
  },
  "Citizens Financial Group": {
-  "n": 413,
-  "sig": "b464983119a3",
+  "n": 417,
+  "sig": "278aa836bbf3",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Santander": {
-  "n": 880,
-  "sig": "d9d58fadde83",
+  "n": 878,
+  "sig": "9e164e6f04a9",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "CIBC Capital Markets": {
-  "n": 579,
-  "sig": "bd8fc7be60c6",
+  "n": 581,
+  "sig": "48b7ee2781ad",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "ING Financial Markets": {
-  "n": 604,
-  "sig": "27860dd609c0",
+  "n": 603,
+  "sig": "510fc9ae5d70",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -498,8 +498,8 @@
   "changed": "2026-11-30"
  },
  "Chubb": {
-  "n": 746,
-  "sig": "0d76be34c604",
+  "n": 748,
+  "sig": "14dd3162f7b0",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -510,8 +510,8 @@
   "changed": "2026-11-30"
  },
  "RGA": {
-  "n": 80,
-  "sig": "e41ac372ef16",
+  "n": 79,
+  "sig": "4bc991d3e19b",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -576,8 +576,8 @@
   "changed": "2026-11-30"
  },
  "Broadridge": {
-  "n": 303,
-  "sig": "c69089c2425b",
+  "n": 304,
+  "sig": "7bb580f1dcd2",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -774,8 +774,8 @@
   "changed": "2026-11-25"
  },
  "Optiver": {
-  "n": 147,
-  "sig": "8a580fd91a2a",
+  "n": 148,
+  "sig": "7300d93fd5c5",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -852,8 +852,8 @@
   "changed": "2026-11-06"
  },
  "Apollo Global Management": {
-  "n": 53,
-  "sig": "54e9ee3771cd",
+  "n": 51,
+  "sig": "07703815a27e",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -961,25 +961,25 @@
  },
  "Allstate": {
   "n": 354,
-  "sig": "3bd4d502947c",
+  "sig": "b195cd26bb9b",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Cigna": {
-  "n": 484,
-  "sig": "15090fe82ae3",
+  "n": 487,
+  "sig": "c26536e6719a",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "The Hartford": {
-  "n": 197,
-  "sig": "9680145e69c4",
+  "n": 199,
+  "sig": "1a694a02d409",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "PayPal": {
-  "n": 383,
-  "sig": "2606b74eea2c",
+  "n": 386,
+  "sig": "8e8d185c114d",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1128,10 +1128,10 @@
   "changed": "2026-11-30"
  },
  "Antares Capital": {
-  "n": 17,
-  "sig": "b1ae73c4f396",
+  "n": 18,
+  "sig": "cab85c238366",
   "checked": "2026-11-30",
-  "changed": "2026-11-19"
+  "changed": "2026-11-30"
  },
  "Sculptor Capital Management": {
   "n": 1,
@@ -1140,8 +1140,8 @@
   "changed": "2026-11-19"
  },
  "Huntington Bancshares": {
-  "n": 746,
-  "sig": "4fc374bacb91",
+  "n": 747,
+  "sig": "f0a0a33c747c",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1152,8 +1152,8 @@
   "changed": "2026-11-30"
  },
  "John Hancock": {
-  "n": 506,
-  "sig": "b2b7507523f2",
+  "n": 508,
+  "sig": "affc7a41e2c0",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1176,8 +1176,8 @@
   "changed": "2026-10-22"
  },
  "Abbott": {
-  "n": 2203,
-  "sig": "ab25f2115465",
+  "n": 2201,
+  "sig": "21daffe82efb",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1206,8 +1206,8 @@
   "changed": "2026-10-23"
  },
  "AlphaSense": {
-  "n": 164,
-  "sig": "b00b333572cf",
+  "n": 165,
+  "sig": "ec8fed143fdd",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1230,14 +1230,14 @@
   "changed": "2026-11-30"
  },
  "Anthropic": {
-  "n": 627,
-  "sig": "72805338f17c",
+  "n": 628,
+  "sig": "8bae05407897",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Applied Materials": {
-  "n": 2290,
-  "sig": "fcb06363fd5f",
+  "n": 2289,
+  "sig": "139803e2d561",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1254,8 +1254,8 @@
   "changed": "2026-10-23"
  },
  "BBVA": {
-  "n": 494,
-  "sig": "56470584f5fb",
+  "n": 493,
+  "sig": "ce67fcea38bd",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1309,7 +1309,7 @@
  },
  "Cardinal Health": {
   "n": 807,
-  "sig": "3d519e3cded1",
+  "sig": "303c557b99bd",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1326,8 +1326,8 @@
   "changed": "2026-11-30"
  },
  "Columbia Bank": {
-  "n": 219,
-  "sig": "540f09904851",
+  "n": 218,
+  "sig": "41e9308673c0",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1399,31 +1399,31 @@
  },
  "Fifth Third Bank": {
   "n": 860,
-  "sig": "d867d41ee4c9",
+  "sig": "c7211911b7f7",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "First Hawaiian Bank": {
-  "n": 119,
-  "sig": "065064a34b8f",
+  "n": 117,
+  "sig": "92b294ab3c25",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "First Horizon Bank": {
-  "n": 282,
-  "sig": "bce916ce5b7b",
+  "n": 283,
+  "sig": "77f326c13aa1",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "First National Bank (FNB Corp)": {
-  "n": 76,
-  "sig": "a1f5d9d35e83",
+  "n": 77,
+  "sig": "6f64a53ebca6",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Fluidstack": {
-  "n": 239,
-  "sig": "1062e4635757",
+  "n": 236,
+  "sig": "fea266650577",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1500,14 +1500,14 @@
   "changed": "2026-11-30"
  },
  "Jackson": {
-  "n": 42,
-  "sig": "f1aedec7c684",
+  "n": 41,
+  "sig": "f10ef30eaa00",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Lambda": {
   "n": 98,
-  "sig": "13873a154ebd",
+  "sig": "70f6d8f36242",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1518,8 +1518,8 @@
   "changed": "2026-11-30"
  },
  "Marsh (also covers Mercer)": {
-  "n": 627,
-  "sig": "1a683af592db",
+  "n": 629,
+  "sig": "b4ea3dbe69e2",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1596,8 +1596,8 @@
   "changed": "2026-11-30"
  },
  "Nubank": {
-  "n": 104,
-  "sig": "610f974793ad",
+  "n": 105,
+  "sig": "b5e9010fd0aa",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1656,8 +1656,8 @@
   "changed": "2026-11-30"
  },
  "Regions Bank": {
-  "n": 475,
-  "sig": "205e97ab3bae",
+  "n": 478,
+  "sig": "dfc6c05c62fa",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1686,8 +1686,8 @@
   "changed": "2026-11-30"
  },
  "SchoolsFirst Federal Credit Union": {
-  "n": 56,
-  "sig": "2cfe294058d4",
+  "n": 55,
+  "sig": "c549b8f7ddb5",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1722,8 +1722,8 @@
   "changed": "2026-10-23"
  },
  "Teledyne Technologies": {
-  "n": 770,
-  "sig": "33f46e727d1c",
+  "n": 771,
+  "sig": "c8ad97240765",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1741,7 +1741,7 @@
  },
  "Turner & Townsend": {
   "n": 3500,
-  "sig": "b5d76f4f1b5c",
+  "sig": "d1293676def7",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1752,14 +1752,14 @@
   "changed": "2026-11-30"
  },
  "USAA": {
-  "n": 182,
-  "sig": "881025a317cd",
+  "n": 185,
+  "sig": "9674f3ad1c7a",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Visa": {
-  "n": 924,
-  "sig": "742d9aec2583",
+  "n": 925,
+  "sig": "2f9b402e7cbb",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1776,8 +1776,8 @@
   "changed": "2026-11-30"
  },
  "Westfield Insurance": {
-  "n": 50,
-  "sig": "bf217c2786bd",
+  "n": 49,
+  "sig": "aacb93bfe5f1",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -1908,8 +1908,8 @@
   "changed": "2026-10-23"
  },
  "Chaos Industries": {
-  "n": 189,
-  "sig": "fd730b2de7c5",
+  "n": 191,
+  "sig": "1247bf61f954",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -2010,8 +2010,8 @@
   "changed": "2026-11-30"
  },
  "William Blair": {
-  "n": 53,
-  "sig": "562ad061701d",
+  "n": 54,
+  "sig": "96db04bdee41",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -2136,10 +2136,10 @@
   "changed": "2026-11-30"
  },
  "Ripple": {
-  "n": 106,
-  "sig": "28a090faf4f4",
+  "n": 105,
+  "sig": "55e52bf45233",
   "checked": "2026-11-30",
-  "changed": "2026-11-27"
+  "changed": "2026-11-30"
  },
  "Consensys": {
   "n": 13,
@@ -2268,8 +2268,8 @@
   "changed": "2026-11-30"
  },
  "Alpaca": {
-  "n": 67,
-  "sig": "362745e06177",
+  "n": 66,
+  "sig": "4d087450cec3",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -2304,8 +2304,8 @@
   "changed": "2026-11-30"
  },
  "Carta": {
-  "n": 81,
-  "sig": "d9c3f0d7c7fc",
+  "n": 82,
+  "sig": "a57c31d37a40",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -2328,8 +2328,8 @@
   "changed": "2026-11-30"
  },
  "Bill.com": {
-  "n": 41,
-  "sig": "b1b5309d1d17",
+  "n": 42,
+  "sig": "6a9909df6d1b",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -2394,10 +2394,10 @@
   "changed": "2026-11-21"
  },
  "Sardine": {
-  "n": 40,
-  "sig": "d74042a1d8d5",
+  "n": 39,
+  "sig": "d1a7ae1f2091",
   "checked": "2026-11-30",
-  "changed": "2026-11-25"
+  "changed": "2026-11-30"
  },
  "Prosper Marketplace": {
   "n": 9,
@@ -2430,8 +2430,8 @@
   "changed": "2026-11-30"
  },
  "Dave": {
-  "n": 8,
-  "sig": "351081843456",
+  "n": 7,
+  "sig": "6a20721483b7",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -2448,8 +2448,8 @@
   "changed": "2026-11-30"
  },
  "Databricks": {
-  "n": 887,
-  "sig": "c47c909e261f",
+  "n": 882,
+  "sig": "e773600f4a06",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -2574,8 +2574,8 @@
   "changed": "2026-11-24"
  },
  "Revolution Medicines": {
-  "n": 347,
-  "sig": "fa0647e0462b",
+  "n": 346,
+  "sig": "644ce8e74001",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -2598,8 +2598,8 @@
   "changed": "2026-10-24"
  },
  "Monster Beverage": {
-  "n": 158,
-  "sig": "948640ca069b",
+  "n": 159,
+  "sig": "d48b68472419",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -2802,8 +2802,8 @@
   "changed": "2026-11-30"
  },
  "Dropbox": {
-  "n": 52,
-  "sig": "4ef359cdc6e0",
+  "n": 50,
+  "sig": "7528a3b6cd44",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -2820,8 +2820,8 @@
   "changed": "2026-10-23"
  },
  "Samsara": {
-  "n": 309,
-  "sig": "f0c802a35ba3",
+  "n": 308,
+  "sig": "ea5d4c0db728",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -2880,10 +2880,10 @@
   "changed": "2026-11-30"
  },
  "Public.com": {
-  "n": 4,
-  "sig": "f15d1ab5efcb",
+  "n": 5,
+  "sig": "443f119fa6cb",
   "checked": "2026-11-30",
-  "changed": "2026-11-17"
+  "changed": "2026-11-30"
  },
  "Nium": {
   "n": 37,
@@ -2899,7 +2899,7 @@
  },
  "Sia Partners": {
   "n": 521,
-  "sig": "9313e6c9592e",
+  "sig": "f6c1c7c605fb",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -2916,8 +2916,8 @@
   "changed": "2026-11-30"
  },
  "DoorDash": {
-  "n": 394,
-  "sig": "f07a5bd927c2",
+  "n": 392,
+  "sig": "1d3e74221e36",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3024,8 +3024,8 @@
   "changed": "2026-11-30"
  },
  "Harvey": {
-  "n": 377,
-  "sig": "8f3726d99442",
+  "n": 378,
+  "sig": "ac2f1ccf3756",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3102,32 +3102,32 @@
   "changed": "2026-10-23"
  },
  "Deutsche Bank": {
-  "n": 1143,
-  "sig": "8b1a4d0f9288",
+  "n": 1127,
+  "sig": "d92d0c2fd0f3",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "LPL Financial": {
-  "n": 324,
-  "sig": "a1eb18954c37",
+  "n": 323,
+  "sig": "7a02cf94b654",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Booz Allen Hamilton": {
-  "n": 2134,
-  "sig": "5a9eef0d3b21",
+  "n": 2136,
+  "sig": "c243ee780f89",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "AIA Group": {
-  "n": 938,
-  "sig": "d3a673df66f6",
+  "n": 939,
+  "sig": "aac174f2fd7a",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "KBR": {
-  "n": 885,
-  "sig": "f281a6f01206",
+  "n": 884,
+  "sig": "86de0f5fc08e",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3138,8 +3138,8 @@
   "changed": "2026-11-30"
  },
  "Parsons": {
-  "n": 1830,
-  "sig": "793ef443fda0",
+  "n": 1831,
+  "sig": "7f254df9af51",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3150,20 +3150,20 @@
   "changed": "2026-11-30"
  },
  "PwC": {
-  "n": 3684,
-  "sig": "f91374118cf5",
+  "n": 3680,
+  "sig": "8e09ed78fb7d",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "IQVIA": {
-  "n": 1915,
-  "sig": "7821b23f3d06",
+  "n": 1914,
+  "sig": "4aef94ead576",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "NVIDIA": {
-  "n": 2624,
-  "sig": "c8abb6d7795e",
+  "n": 2628,
+  "sig": "1439c8694c8a",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3180,14 +3180,14 @@
   "changed": "2026-11-30"
  },
  "Medtronic": {
-  "n": 812,
-  "sig": "4c14b521d923",
+  "n": 814,
+  "sig": "1439c4cfbb6a",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Genpact": {
-  "n": 1507,
-  "sig": "b319da5c7620",
+  "n": 1506,
+  "sig": "771414604850",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3199,7 +3199,7 @@
  },
  "Bristol Myers Squibb": {
   "n": 571,
-  "sig": "217fa261d685",
+  "sig": "800f7999ff8f",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3222,8 +3222,8 @@
   "changed": "2026-11-30"
  },
  "Home Depot": {
-  "n": 950,
-  "sig": "e000cf39f44b",
+  "n": 954,
+  "sig": "94117bf280e7",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3234,8 +3234,8 @@
   "changed": "2026-11-30"
  },
  "Highmark Health": {
-  "n": 1862,
-  "sig": "1451295ed9cb",
+  "n": 1861,
+  "sig": "ab4e89e8bf74",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3246,8 +3246,8 @@
   "changed": "2026-11-30"
  },
  "Guidehouse": {
-  "n": 864,
-  "sig": "d929889bb489",
+  "n": 865,
+  "sig": "c5361e861620",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3258,8 +3258,8 @@
   "changed": "2026-11-30"
  },
  "Pacific Life": {
-  "n": 124,
-  "sig": "a3426f494b8d",
+  "n": 125,
+  "sig": "66237b41a940",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3270,8 +3270,8 @@
   "changed": "2026-11-30"
  },
  "Thermo Fisher Scientific": {
-  "n": 3172,
-  "sig": "8e9ba0de8106",
+  "n": 3177,
+  "sig": "cdd7802197d7",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3306,14 +3306,14 @@
   "changed": "2026-11-30"
  },
  "Amgen": {
-  "n": 1723,
-  "sig": "22003e5881ab",
+  "n": 1714,
+  "sig": "117dd809542f",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Stryker": {
-  "n": 1465,
-  "sig": "11e80dc8a62d",
+  "n": 1464,
+  "sig": "768c3558c08d",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3324,14 +3324,14 @@
   "changed": "2026-10-24"
  },
  "Gilead Sciences": {
-  "n": 398,
-  "sig": "193ab84c2b90",
+  "n": 397,
+  "sig": "5aceabe6ef67",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Carrier": {
-  "n": 842,
-  "sig": "0fe3c070ec2b",
+  "n": 830,
+  "sig": "6507c8d65170",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3360,20 +3360,20 @@
   "changed": "2026-10-24"
  },
  "Humana": {
-  "n": 319,
-  "sig": "5d3fc8b3949d",
+  "n": 322,
+  "sig": "eda795724be9",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "McKesson": {
-  "n": 676,
-  "sig": "6f57b17e0b4b",
+  "n": 673,
+  "sig": "7156780c3b7d",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Commonwealth Bank of Australia": {
-  "n": 206,
-  "sig": "b7a2a095797f",
+  "n": 208,
+  "sig": "94a4d39e2b2d",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3384,8 +3384,8 @@
   "changed": "2026-11-30"
  },
  "Sanofi": {
-  "n": 1182,
-  "sig": "a2e548680c55",
+  "n": 1180,
+  "sig": "37dc089a8bc9",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3396,8 +3396,8 @@
   "changed": "2026-10-24"
  },
  "Trane": {
-  "n": 1308,
-  "sig": "81d8c83f2aaf",
+  "n": 1307,
+  "sig": "42bc96d031cc",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3420,8 +3420,8 @@
   "changed": "2026-11-30"
  },
  "Vontobel": {
-  "n": 38,
-  "sig": "b7f7344090c2",
+  "n": 39,
+  "sig": "98ac32b43b13",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3432,8 +3432,8 @@
   "changed": "2026-11-27"
  },
  "Equifax": {
-  "n": 158,
-  "sig": "27565488cf55",
+  "n": 159,
+  "sig": "878f486d9ee3",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3468,8 +3468,8 @@
   "changed": "2026-11-30"
  },
  "Fiserv": {
-  "n": 400,
-  "sig": "1723d6fc9b5d",
+  "n": 398,
+  "sig": "785de42299af",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3522,20 +3522,20 @@
   "changed": "2026-11-30"
  },
  "GE Vernova": {
-  "n": 2132,
-  "sig": "8826d790b2e3",
+  "n": 2130,
+  "sig": "dc5194fbb7b0",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "General Motors": {
-  "n": 538,
-  "sig": "4c340e32aba1",
+  "n": 537,
+  "sig": "d52f4a037baf",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Micron": {
-  "n": 2908,
-  "sig": "f97c00e281ec",
+  "n": 2910,
+  "sig": "587b8ca4b483",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3546,8 +3546,8 @@
   "changed": "2026-10-24"
  },
  "Leidos": {
-  "n": 2236,
-  "sig": "9e19c19f5845",
+  "n": 2243,
+  "sig": "884dc87e8b97",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3576,32 +3576,32 @@
   "changed": "2026-11-30"
  },
  "Newrez": {
-  "n": 76,
-  "sig": "fddc878a0c70",
+  "n": 77,
+  "sig": "fe28c7513dfa",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Merck": {
-  "n": 699,
-  "sig": "c2c03c137c89",
+  "n": 681,
+  "sig": "246140270d5f",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Labcorp": {
-  "n": 1590,
-  "sig": "67cf5dace6f5",
+  "n": 1592,
+  "sig": "a80f7d49142c",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "GE HealthCare": {
   "n": 1100,
-  "sig": "0df5457bce2a",
+  "sig": "b8401058967f",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Lowe's": {
-  "n": 12768,
-  "sig": "7928060d90b4",
+  "n": 12790,
+  "sig": "36586f5db99f",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3642,14 +3642,14 @@
   "changed": "2026-11-20"
  },
  "Global Payments": {
-  "n": 505,
-  "sig": "4c4471dc9f22",
+  "n": 504,
+  "sig": "83e9cf7ab8f2",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Gartner": {
   "n": 796,
-  "sig": "41ede4aa089a",
+  "sig": "152d86b60574",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3666,8 +3666,8 @@
   "changed": "2026-11-30"
  },
  "AES": {
-  "n": 129,
-  "sig": "9db264ab4d8b",
+  "n": 128,
+  "sig": "677416422e39",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3697,7 +3697,7 @@
  },
  "BorgWarner": {
   "n": 347,
-  "sig": "ae9ac153a4d9",
+  "sig": "458677d28ae6",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3727,7 +3727,7 @@
  },
  "Entegris": {
   "n": 606,
-  "sig": "77e2d1a7d600",
+  "sig": "40ecf4853219",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3756,14 +3756,14 @@
   "changed": "2026-11-30"
  },
  "Salesforce": {
-  "n": 1559,
-  "sig": "90256e55b459",
+  "n": 1560,
+  "sig": "a693cf1ab65e",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "RTX": {
-  "n": 4246,
-  "sig": "2523477604de",
+  "n": 4247,
+  "sig": "10306c465236",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3834,8 +3834,8 @@
   "changed": "2026-11-30"
  },
  "eBay": {
-  "n": 269,
-  "sig": "75fe89c0f76f",
+  "n": 268,
+  "sig": "8825b924d264",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3846,8 +3846,8 @@
   "changed": "2026-11-30"
  },
  "US Foods": {
-  "n": 574,
-  "sig": "b574b0ad9e2b",
+  "n": 570,
+  "sig": "defeefc60a0e",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3858,8 +3858,8 @@
   "changed": "2026-11-30"
  },
  "Flowserve": {
-  "n": 396,
-  "sig": "6b94082b1193",
+  "n": 395,
+  "sig": "bb257a1acdb4",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3870,8 +3870,8 @@
   "changed": "2026-10-24"
  },
  "Zebra Technologies": {
-  "n": 251,
-  "sig": "8ec0f4788c9e",
+  "n": 252,
+  "sig": "0478e4a393ad",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3924,8 +3924,8 @@
   "changed": "2026-10-23"
  },
  "FICO": {
-  "n": 74,
-  "sig": "6b1e71abca12",
+  "n": 75,
+  "sig": "396305a4d6c0",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3936,8 +3936,8 @@
   "changed": "2026-11-30"
  },
  "HP Inc": {
-  "n": 891,
-  "sig": "e6c8288b6149",
+  "n": 892,
+  "sig": "6c686c485ec2",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3948,8 +3948,8 @@
   "changed": "2026-11-30"
  },
  "AEP": {
-  "n": 193,
-  "sig": "c48713a6b29a",
+  "n": 194,
+  "sig": "ae31a461b01a",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3960,8 +3960,8 @@
   "changed": "2026-11-30"
  },
  "Centene": {
-  "n": 433,
-  "sig": "321627b82134",
+  "n": 431,
+  "sig": "a2eedf672c5e",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3972,8 +3972,8 @@
   "changed": "2026-11-30"
  },
  "Ameren": {
-  "n": 78,
-  "sig": "eb478505b557",
+  "n": 79,
+  "sig": "cb596ff14312",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -3990,8 +3990,8 @@
   "changed": "2026-10-23"
  },
  "Cboe": {
-  "n": 108,
-  "sig": "5179a971f319",
+  "n": 107,
+  "sig": "c918c12294b6",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4044,8 +4044,8 @@
   "changed": "2026-10-24"
  },
  "Toyota Motor North America / Toyota Financial": {
-  "n": 129,
-  "sig": "0fba536a2c82",
+  "n": 130,
+  "sig": "ce8d94df4d32",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4080,26 +4080,26 @@
   "changed": "2026-10-24"
  },
  "Dexcom": {
-  "n": 286,
-  "sig": "d3a998c1de16",
+  "n": 287,
+  "sig": "7089ee5c0e6d",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Nike": {
-  "n": 590,
-  "sig": "f8b6432ce087",
+  "n": 588,
+  "sig": "7fa98e17bc85",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Aristocrat": {
   "n": 199,
-  "sig": "7fe9cba21561",
+  "sig": "1430fa63866b",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "MGM Resorts": {
-  "n": 487,
-  "sig": "c781ab88fed3",
+  "n": 496,
+  "sig": "a37822ba6271",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4110,8 +4110,8 @@
   "changed": "2026-10-22"
  },
  "Aptiv": {
-  "n": 788,
-  "sig": "dbd48a6604b4",
+  "n": 789,
+  "sig": "ad32f1c5f2f8",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4129,7 +4129,7 @@
  },
  "Motorola Solutions": {
   "n": 865,
-  "sig": "c020d6a7e1c2",
+  "sig": "2033b7e5e774",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4147,13 +4147,13 @@
  },
  "Trimble": {
   "n": 170,
-  "sig": "38c215f4d308",
+  "sig": "c1e3bae2ac78",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Jabil": {
-  "n": 2341,
-  "sig": "14915ef62a67",
+  "n": 2346,
+  "sig": "7e352a1b0265",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4200,8 +4200,8 @@
   "changed": "2026-11-30"
  },
  "Huron Consulting": {
-  "n": 267,
-  "sig": "190fbfa8b67d",
+  "n": 268,
+  "sig": "9c310ff22fee",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4218,8 +4218,8 @@
   "changed": "2026-11-22"
  },
  "Exeter Finance": {
-  "n": 10,
-  "sig": "8974264682b1",
+  "n": 9,
+  "sig": "a5acf65a4d7c",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4254,8 +4254,8 @@
   "changed": "2026-10-24"
  },
  "Ingredion": {
-  "n": 202,
-  "sig": "467872a1383b",
+  "n": 203,
+  "sig": "d873bd52e485",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4266,8 +4266,8 @@
   "changed": "2026-10-24"
  },
  "Pfizer": {
-  "n": 671,
-  "sig": "3d5907daeecc",
+  "n": 669,
+  "sig": "1c9eb480a978",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4284,8 +4284,8 @@
   "changed": "2026-10-24"
  },
  "GSK": {
-  "n": 853,
-  "sig": "930f93f278ce",
+  "n": 849,
+  "sig": "e3ac44020d9d",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4368,14 +4368,14 @@
   "changed": "2026-10-24"
  },
  "Cisco": {
-  "n": 1319,
-  "sig": "ea7a0278606a",
+  "n": 1324,
+  "sig": "856fed2dcf2c",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "KLA": {
-  "n": 1195,
-  "sig": "ce9115dd5279",
+  "n": 1196,
+  "sig": "276bc3b14a7f",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4386,8 +4386,8 @@
   "changed": "2026-10-24"
  },
  "Maersk": {
-  "n": 1189,
-  "sig": "2eb89b24627c",
+  "n": 1191,
+  "sig": "160c378c78bd",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4434,8 +4434,8 @@
   "changed": "2026-11-25"
  },
  "Dow": {
-  "n": 189,
-  "sig": "0b0acab09485",
+  "n": 186,
+  "sig": "5a7998e07054",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4506,8 +4506,8 @@
   "changed": "2026-10-24"
  },
  "DaVita": {
-  "n": 3176,
-  "sig": "18b3e29dfeed",
+  "n": 3162,
+  "sig": "fb6927483ce1",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4518,8 +4518,8 @@
   "changed": "2026-10-23"
  },
  "Tyson Foods": {
-  "n": 408,
-  "sig": "96a88769b38c",
+  "n": 410,
+  "sig": "101e310d3f94",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4566,8 +4566,8 @@
   "changed": "2026-10-23"
  },
  "Polaris": {
-  "n": 113,
-  "sig": "3e47a3053640",
+  "n": 112,
+  "sig": "ddf1d29730e5",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4578,8 +4578,8 @@
   "changed": "2026-11-30"
  },
  "DraftKings": {
-  "n": 61,
-  "sig": "1c5b607acdc3",
+  "n": 60,
+  "sig": "75d37a1e1495",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4590,8 +4590,8 @@
   "changed": "2026-11-30"
  },
  "Essex Property Trust": {
-  "n": 70,
-  "sig": "3af04cc35dba",
+  "n": 71,
+  "sig": "3800a0700022",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4602,8 +4602,8 @@
   "changed": "2026-10-23"
  },
  "Fox Corporation": {
-  "n": 291,
-  "sig": "5bfa42a35609",
+  "n": 294,
+  "sig": "20a490a3c471",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4638,8 +4638,8 @@
   "changed": "2026-11-30"
  },
  "Zayo": {
-  "n": 211,
-  "sig": "cdfd119e1ff0",
+  "n": 212,
+  "sig": "a13b84eef6e4",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4686,8 +4686,8 @@
   "changed": "2026-10-23"
  },
  "First Merchants": {
-  "n": 67,
-  "sig": "fd4e244eff26",
+  "n": 65,
+  "sig": "b6cd57dd4b72",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4698,32 +4698,32 @@
   "changed": "2026-11-24"
  },
  "Goldman Sachs": {
-  "n": 768,
-  "sig": "b254ebf22dfe",
+  "n": 769,
+  "sig": "497c55780a79",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Scotiabank": {
-  "n": 265,
-  "sig": "7325a1a2b810",
+  "n": 263,
+  "sig": "a54e61ab6854",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Standard Chartered": {
-  "n": 243,
-  "sig": "aaf4f4c42721",
+  "n": 237,
+  "sig": "ad7c6b96d6cf",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "SMBC": {
-  "n": 147,
-  "sig": "88a1b302b488",
+  "n": 148,
+  "sig": "1d3e9a2ba473",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "MSCI": {
-  "n": 132,
-  "sig": "e2c828a0e7ac",
+  "n": 131,
+  "sig": "aa4f85041e6a",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4734,8 +4734,8 @@
   "changed": "2026-11-23"
  },
  "New York Life": {
-  "n": 64,
-  "sig": "238b657f6772",
+  "n": 315,
+  "sig": "bc3ebaf9a7f3",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4746,8 +4746,8 @@
   "changed": "2026-11-30"
  },
  "HSBC": {
-  "n": 1276,
-  "sig": "a7d003af57a9",
+  "n": 1275,
+  "sig": "f1ea92c2a75f",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4776,20 +4776,20 @@
   "changed": "2026-11-30"
  },
  "UBS": {
-  "n": 554,
-  "sig": "0a014b9e1cf5",
+  "n": 551,
+  "sig": "6fbeb035aeb6",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Charles Schwab": {
-  "n": 285,
-  "sig": "8cf08c602b90",
+  "n": 280,
+  "sig": "626f4462a753",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "TD Bank": {
-  "n": 1539,
-  "sig": "5cdd50f6dfdc",
+  "n": 1545,
+  "sig": "93f29544c380",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4854,14 +4854,14 @@
   "changed": "2026-11-30"
  },
  "Susquehanna International Group": {
-  "n": 267,
-  "sig": "06cf757a1424",
+  "n": 268,
+  "sig": "5c670f709fec",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "ANZ": {
-  "n": 145,
-  "sig": "288528dd1ab6",
+  "n": 146,
+  "sig": "55894791b9ba",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4878,8 +4878,8 @@
   "changed": "2026-11-30"
  },
  "Nordea": {
-  "n": 140,
-  "sig": "37aa50512a83",
+  "n": 106,
+  "sig": "f58870b44217",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4890,8 +4890,8 @@
   "changed": "2026-11-30"
  },
  "SS&C Technologies": {
-  "n": 389,
-  "sig": "4c720b971f7f",
+  "n": 390,
+  "sig": "5bc2d30d7e2b",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4902,20 +4902,20 @@
   "changed": "2026-10-22"
  },
  "Macquarie": {
-  "n": 559,
-  "sig": "030bc59708a8",
+  "n": 556,
+  "sig": "05593fddb366",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Danske Bank": {
-  "n": 114,
-  "sig": "5f8f45f86e70",
+  "n": 102,
+  "sig": "5efba0c03223",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Commerzbank": {
-  "n": 412,
-  "sig": "5c5cb645249f",
+  "n": 406,
+  "sig": "f5c1df0cd8e3",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4926,8 +4926,8 @@
   "changed": "2026-11-16"
  },
  "Intesa Sanpaolo": {
-  "n": 122,
-  "sig": "b5b3f1c24704",
+  "n": 118,
+  "sig": "08cae8855c54",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4963,25 +4963,25 @@
  },
  "Fitch Ratings": {
   "n": 195,
-  "sig": "1f2281c75091",
+  "sig": "c0ac0b9b8670",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "London Stock Exchange Group": {
-  "n": 667,
-  "sig": "f2a5c6a667d1",
+  "n": 668,
+  "sig": "c4278c3c705e",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "State Farm": {
   "n": 234,
-  "sig": "aaf60dfa1497",
+  "sig": "edbdd6b33c49",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Schroders": {
-  "n": 102,
-  "sig": "be48388afd0b",
+  "n": 101,
+  "sig": "8059b67237ea",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -4993,7 +4993,7 @@
  },
  "Aon": {
   "n": 1063,
-  "sig": "09dd0f75d387",
+  "sig": "2d369f922634",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5022,26 +5022,26 @@
   "changed": "2026-11-30"
  },
  "Deloitte": {
-  "n": 1395,
-  "sig": "0b3abd3ab715",
+  "n": 1396,
+  "sig": "18b4dd16e894",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "EY": {
-  "n": 496,
-  "sig": "8317e58b3a2a",
+  "n": 498,
+  "sig": "4ff703f2a6fa",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "KPMG": {
-  "n": 782,
-  "sig": "0eb3139508f2",
+  "n": 783,
+  "sig": "075815d8b9ec",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "East West Bank": {
-  "n": 229,
-  "sig": "d9df54b770e5",
+  "n": 228,
+  "sig": "f7fad1b5a448",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5064,14 +5064,14 @@
   "changed": "2026-11-30"
  },
  "Commerce Bank": {
-  "n": 154,
-  "sig": "f9c16afd2bb7",
+  "n": 153,
+  "sig": "3c14cde3f833",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Simmons Bank": {
-  "n": 141,
-  "sig": "cb38ba240467",
+  "n": 142,
+  "sig": "9c8455e5357d",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5088,8 +5088,8 @@
   "changed": "2026-11-30"
  },
  "First Interstate Bank": {
-  "n": 105,
-  "sig": "3ec2c6ab4e13",
+  "n": 106,
+  "sig": "6411aa1527a9",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5112,8 +5112,8 @@
   "changed": "2026-11-30"
  },
  "Valley National Bank": {
-  "n": 172,
-  "sig": "2bc04919240b",
+  "n": 173,
+  "sig": "50bf456e2364",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5160,14 +5160,14 @@
   "changed": "2026-11-30"
  },
  "Zions Bancorporation": {
-  "n": 84,
-  "sig": "dea0de1d0f71",
+  "n": 83,
+  "sig": "9d9572f37ba4",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Credit Agricole CIB": {
-  "n": 243,
-  "sig": "4b22e070c156",
+  "n": 245,
+  "sig": "6245a44e1ef3",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5178,8 +5178,8 @@
   "changed": "2026-11-30"
  },
  "Bank of Hope": {
-  "n": 68,
-  "sig": "dfe366cb04f5",
+  "n": 69,
+  "sig": "0fc118e79f45",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5202,8 +5202,8 @@
   "changed": "2026-11-30"
  },
  "Banc of California": {
-  "n": 92,
-  "sig": "25120eed5ab4",
+  "n": 95,
+  "sig": "1aa8b30aa4b4",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5214,8 +5214,8 @@
   "changed": "2026-11-30"
  },
  "SouthState Bank": {
-  "n": 165,
-  "sig": "31915789ef0c",
+  "n": 164,
+  "sig": "2f072bd29c89",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5251,7 +5251,7 @@
  },
  "WaFd Bank": {
   "n": 80,
-  "sig": "b35a39a86b08",
+  "sig": "08a26ef13f70",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5340,8 +5340,8 @@
   "changed": "2026-11-30"
  },
  "W. R. Berkley": {
-  "n": 239,
-  "sig": "8357f12bc662",
+  "n": 237,
+  "sig": "647fdc9a911e",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5352,8 +5352,8 @@
   "changed": "2026-11-30"
  },
  "Liberty Mutual": {
-  "n": 236,
-  "sig": "4e629ee7867b",
+  "n": 233,
+  "sig": "64f91fc65d79",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5430,8 +5430,8 @@
   "changed": "2026-11-25"
  },
  "Q2": {
-  "n": 61,
-  "sig": "b463c8a398ac",
+  "n": 62,
+  "sig": "95f99137cda4",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5485,13 +5485,13 @@
  },
  "Zurich Insurance": {
   "n": 252,
-  "sig": "71e4018fa7f2",
+  "sig": "ec3a406cf0fe",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Swiss Re": {
-  "n": 145,
-  "sig": "b9a67327f785",
+  "n": 146,
+  "sig": "66d0dcd20d5e",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5544,8 +5544,8 @@
   "changed": "2026-11-30"
  },
  "Marqeta": {
-  "n": 33,
-  "sig": "8ef9ee05cedf",
+  "n": 32,
+  "sig": "f5a0bc82fc76",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5640,8 +5640,8 @@
   "changed": "2026-11-23"
  },
  "ExxonMobil": {
-  "n": 181,
-  "sig": "767650a81e18",
+  "n": 180,
+  "sig": "76ea72e79fb9",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5652,8 +5652,8 @@
   "changed": "2026-11-30"
  },
  "Constellation Energy": {
-  "n": 380,
-  "sig": "855971907e1c",
+  "n": 379,
+  "sig": "9841a87628a7",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5700,8 +5700,8 @@
   "changed": "2026-11-27"
  },
  "Grant Thornton US": {
-  "n": 166,
-  "sig": "47a92a2a62e5",
+  "n": 165,
+  "sig": "60b39fad60f9",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5725,13 +5725,13 @@
  },
  "Kroll": {
   "n": 346,
-  "sig": "ce1e5d7b3abd",
+  "sig": "ef0aa3ff33d5",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
  "Pilot Company": {
-  "n": 1929,
-  "sig": "a70c6537357b",
+  "n": 1928,
+  "sig": "1edad8436394",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5778,8 +5778,8 @@
   "changed": "2026-11-17"
  },
  "Authentic Brands Group": {
-  "n": 40,
-  "sig": "fbb62a448413",
+  "n": 41,
+  "sig": "7e9462681683",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -5820,8 +5820,8 @@
   "changed": "2026-11-30"
  },
  "VASA Fitness": {
-  "n": 417,
-  "sig": "d0602048583f",
+  "n": 420,
+  "sig": "5fc24b5b9251",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -6018,8 +6018,8 @@
   "changed": "2026-11-30"
  },
  "Cushman & Wakefield": {
-  "n": 2150,
-  "sig": "f4aeae39defb",
+  "n": 2152,
+  "sig": "0cd52c03388a",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -6030,8 +6030,8 @@
   "changed": "2026-11-30"
  },
  "TruStage": {
-  "n": 29,
-  "sig": "610b45b60b6c",
+  "n": 28,
+  "sig": "5832ee0cbe8b",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -6096,8 +6096,8 @@
   "changed": "2026-11-30"
  },
  "Dominium": {
-  "n": 158,
-  "sig": "6020fd42d069",
+  "n": 157,
+  "sig": "f941d4ef084c",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
@@ -6126,8 +6126,8 @@
   "changed": "2026-11-24"
  },
  "Target": {
-  "n": 14184,
-  "sig": "5aa03371b334",
+  "n": 14173,
+  "sig": "94d63fa1f134",
   "checked": "2026-11-30",
   "changed": "2026-11-30"
  },
